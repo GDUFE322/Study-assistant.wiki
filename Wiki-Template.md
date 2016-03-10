@@ -8,9 +8,10 @@
 * Team Members:
    
 **SCRUM MASTER：**@zcx
-**PRODUCT OWNER：**@zxx,@wjh
-**DEVELOPMERS：**@cym,@zxx,@wjh,@zcx
 
+**PRODUCT OWNER：**@zxx,@wjh
+
+**DEVELOPMERS：**@cym,@zxx,@wjh,@zcx
 
 * E-mail:zcx.pandora@qq.com
 
