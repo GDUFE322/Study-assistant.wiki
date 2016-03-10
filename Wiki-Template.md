@@ -1,9 +1,9 @@
 ### App name
-·Study-assistant
+**·**Study-assistant
 ### Team
-·Team Members
+* **·**Team Members
    zxx,wjh
    cym,zcx
-·E-mail:zcx.pandora@qq.com
+* **·**E-mail:zcx.pandora@qq.com
 
  
