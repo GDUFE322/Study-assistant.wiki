@@ -13,7 +13,7 @@
 
 * DEVELOPMERS：@cym,@zxx,@wjh,@zcx
 
-* E-mail:zcx.pandora@qq.com
+* E-mail: zcx.pandora@qq.com
 
 ***
 
