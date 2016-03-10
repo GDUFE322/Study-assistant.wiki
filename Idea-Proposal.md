@@ -39,10 +39,7 @@ undergraduates especially juniors and seniors.
 APP主要为广大学生用户提供课程笔记的资源，只要注册登录我们的APP，用户将有机会得到自己在图书馆找不到的学习精髓以及学霸的“”考试秘籍”，同时也可以解决因为急事而遗漏的笔记。
 ***
 
-
-9.What are the risks associated with the development of this app? Why wouldn it be delivered completely, on time and on budget? Identify 4 to 6 risks that are relevant in your case.
-***
+*
 
 
-10.What similar apps exist on the market? (at least 5 apps)
 ***
