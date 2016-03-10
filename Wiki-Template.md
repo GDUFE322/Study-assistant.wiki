@@ -20,6 +20,6 @@
 ***
 
 ### Idea Proposal
-
+[Idea-Proposal](https://github.com/GDUFE322/Study-assistant/wiki/Idea-Proposal)
 ### Product Backlog
 
