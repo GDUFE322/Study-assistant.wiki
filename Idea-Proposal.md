@@ -36,10 +36,15 @@ undergraduates especially juniors and seniors.
 
 8.How is this app unique?
 
-APP主要为广大学生用户提供课程笔记的资源，只要注册登录我们的APP，用户将有机会得到自己在图书馆找不到的学习精髓以及学霸的“”考试秘籍”，同时也可以解决因为急事而遗漏的笔记。
+APP主要为广大学生用户提供课程笔记的资源，只要注册登录我们的APP，用户将有机会得到自己在图书馆找不到的学习精髓以及学霸的“考试秘籍”，同时也可以解决因为急事而遗漏的笔记。
 ***
 
-*
+9.What similar apps exist on the market? (at least 5 apps)
 
-
+* 超级课程表
+* 作业帮
+* 学霸君
+* 猿题库
+* 网易云课堂
+* 我要自学网
 ***
