@@ -50,4 +50,9 @@
 
 
 ### Code
-* 
+* Link to the code. Be sure that all team members contribute to the code.
+
+
+### Testing
+* Link to bug reports organized by sprint
+      1. Sprint 1
