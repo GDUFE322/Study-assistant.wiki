@@ -1,9 +1,19 @@
 @zcx
+
 1 - What did I accomplished since the last Scrum？
-    （1）完成idea proposal；（2）学习Scrum过程和使用Github。
+
+    （1）完成idea proposal；
+
+    （2）学习Scrum过程和使用Github。
+
 2 - What will I do until the next Scrum?
-     （）
+
+     开始进行第一个sprint 任务
+
 3 - What obstacles are impeding my progress?
+
+
+***
 
 @zxx
 1 - What did I accomplished since the last Scrum？
