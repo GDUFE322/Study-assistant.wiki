@@ -39,7 +39,7 @@
 
 ***
 ### Scrum
-* [Scrum-meeting3-11-16](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3-11-16/_edit)
+* [Scrum-meeting3-11-16](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3-11-16)
 
 
 ***
