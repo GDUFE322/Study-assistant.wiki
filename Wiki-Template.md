@@ -34,3 +34,12 @@
 ### Product Backlog
 * [Usecase](https://github.com/GDUFE322/Study-assistant/wiki/Usecase)
 * [Product-Backlog](https://github.com/GDUFE322/Study-assistant/wiki/Product-Backlog)
+
+
+
+***
+### Scrum
+* 
+
+
+***
