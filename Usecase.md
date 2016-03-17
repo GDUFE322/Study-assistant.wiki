@@ -1,4 +1,10 @@
 ### User UML
 ![](http://nj.poms.baidupcs.com/file/0fc11ca5c401233132a5273d106b2c43?bkt=p3-14000fc11ca5c401233132a5273d106b2c432877ef390000000bd8ba&fid=3641365279-246327-1084105516874035&time=1458224500&sign=FDTAXGEROLBH-DCb740ccc5511e5e8fedcff06b081203-WID49APgmLGFHu24RECMX6pT4hU%3D&to=nb&fm=Yan,B,T,t&sta_dx=1&sta_cs=0&sta_ft=bmp&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=14000fc11ca5c401233132a5273d106b2c432877ef390000000bd8ba&sl=76480590&expires=1458310900&rt=sh&r=342812083&mlogid=1784264124823237584&owner=246327&vuk=3641365279&vbdid=2758697113&fin=User%20UML.bmp&fn=User%20UML.bmp&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=1784264124823237584&dp-callid=0.1.1)
 
+### Manager UML1
+![](http://nj.poms.baidupcs.com/file/94094d576336b5e5dc592bfbe7f8aeac?bkt=p3-140094094d576336b5e5dc592bfbe7f8aeac4b5f416200000007ad42&fid=3641365279-246327-907688412314644&time=1458224673&sign=FDTAXGEROLBH-DCb740ccc5511e5e8fedcff06b081203-fqg6c5uINfisXWvUnhqUVesA1VM%3D&to=nb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=bmp&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=140094094d576336b5e5dc592bfbe7f8aeac4b5f416200000007ad42&sl=76480590&expires=1458311073&rt=sh&r=179563470&mlogid=1784310231307668245&owner=246327&vuk=3641365279&vbdid=2758697113&fin=Manager%20UML1.bmp&fn=Manager%20UML1.bmp&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=1784310231307668245&dp-callid=0.1.1)
+
+### Manager UML2
+![](http://nj.poms.baidupcs.com/file/b00a4a467a7c17d318c441f54ba22dd4?bkt=p3-1400b00a4a467a7c17d318c441f54ba22dd4390f7fa30000000746ee&fid=3641365279-246327-65932330189905&time=1458224744&sign=FDTAXGEROLBH-DCb740ccc5511e5e8fedcff06b081203-0FEdG4fzLXUKREclLrJxfhktExU%3D&to=nb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=bmp&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=1400b00a4a467a7c17d318c441f54ba22dd4390f7fa30000000746ee&sl=76480590&expires=1458311144&rt=sh&r=205918406&mlogid=1784329820210654239&owner=246327&vuk=3641365279&vbdid=2758697113&fin=Manager%20UML2.bmp&fn=Manager%20UML2.bmp&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=1784329820210654239&dp-callid=0.1.1)
+
 
