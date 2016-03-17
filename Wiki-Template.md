@@ -34,7 +34,7 @@
 ### Product Backlog
 * [Usecase](https://github.com/GDUFE322/Study-assistant/wiki/Usecase)
 * [Product-Backlog](https://github.com/GDUFE322/Study-assistant/wiki/Product-Backlog)
-[需求验证](https://github.com/GDUFE322/Study-assistant/wiki/%E9%9C%80%E6%B1%82%E9%AA%8C%E8%AF%81)
+
 
 
 ***
