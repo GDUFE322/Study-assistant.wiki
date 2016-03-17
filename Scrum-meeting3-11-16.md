@@ -11,6 +11,7 @@
      开始进行第一个sprint 任务
 
 3 - What obstacles are impeding my progress?
+    
      学习开发的过程
 
 ***
@@ -25,7 +26,7 @@
 
 2 - What will I do until the next Scrum?
 
-     
+     编写
 
 3 - What obstacles are impeding my progress?
 ***
