@@ -8,7 +8,7 @@
 
 2 - What will I do until the next Scrum?
 
-     开始进行第一个sprint 任务
+     开始进行第一个sprint 任务，编写sprint planning计划。
 
 3 - What obstacles are impeding my progress?
     
@@ -26,9 +26,11 @@
 
 2 - What will I do until the next Scrum?
 
-     编写
+     编写Requirements Validation，进一步完善细化Product Backlog。
 
 3 - What obstacles are impeding my progress?
+
+     没有。
 ***
 
 
@@ -43,8 +45,11 @@
 
 2 - What will I do until the next Scrum?
 
-     
+     进一步完善细化Product Backlog，绘制管理员用例图和客户用例图。
+
 3 - What obstacles are impeding my progress?
+
+     没有。
 
 ***
 
@@ -59,6 +64,8 @@
 
 2 - What will I do until the next Scrum?
 
-     
+     帮助细化sprint planning。
 
 3 - What obstacles are impeding my progress?
+
+     暂时没有
