@@ -1,1 +1,1 @@
-![](http://xiangce.baidu.com/picture/album/list/01ba1c13ca4036e1be163b988b5c82dafeb3ac6a?isscore=1#isScore)
+![](http://xiangce.baidu.com/picture/detail/2de34066e8d929ab0fd6a3476c37942454f2f510?from=dialog)
