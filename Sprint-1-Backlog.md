@@ -1,1 +1,58 @@
-![](http://nj.poms.baidupcs.com/file/966fbf276a298b27a015b03f09d61092?bkt=p3-1400966fbf276a298b27a015b03f09d610928499766f000000004090&fid=3641365279-246327-915332221277198&time=1458222063&sign=FDTAXGEROLBH-DCb740ccc5511e5e8fedcff06b081203-uonbf9Ob7pGaFtSINW1HcL3zpFQ%3D&to=nb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=png&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=1400966fbf276a298b27a015b03f09d610928499766f000000004090&sl=79167566&expires=1458308463&rt=sh&r=686939309&mlogid=1783609684800977472&owner=246327&vuk=3641365279&vbdid=3583878591&fin=sprint%20backlog.png&fn=sprint%20backlog.png&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=1783609684800977472&dp-callid=0.1.1)
+### ●Sprint goal
+
+List the US you will implement
+
+*  #US1 – 编写新用户注册界面，收集新用户的个人资料，然后成功注册后跳转至主界面。
+
+*  #US2 – 编写用户登录界面，用户使用已注册的手机号登录，若密码正确，则跳转至用户主界面，否则则要求重新输入密码。
+***
+
+### ●Label
+
+Sprint 1 backlog
+***
+
+### ●Decompose each story into tasks
+
+* US1
+
+  T1 –制作新用户注册界面，实现跳转页面的功能。
+
+  T2 – 编写数据库存储新用户的注册资料信息。
+
+* US2
+
+  T3 – 编写用户登录界面，并实现界面跳转功能。
+
+  T4 – 连接数据库，核对用户登录信息是否正确。
+
+***
+
+### ●Assign the tasks to dev
+
+* #T1
+
+Developer: @wjh,@zcx
+
+Time: 6 Hours
+
+* #T2
+
+Developer:@zxx,@zcx
+
+Time: 7 Hours 
+
+* #T3
+
+Developer: @zxx,@cym
+
+Time: 7 Hours  
+
+* #T4
+
+Developer: @wjh,@cym
+
+Time: 6 Hours
+
+
+
