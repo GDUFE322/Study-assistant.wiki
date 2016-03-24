@@ -1,10 +1,6 @@
 ### User UML
 ![](http://nj02all01.baidupcs.com/file/effb8b5371872ddb8857ddf67388bf3d?bkt=p3-1400effb8b5371872ddb8857ddf67388bf3da504f1a400000000561b&fid=3306957965-250528-783601647683619&time=1458366274&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-4az4ij%2Bv8rNHNtSTzce8sGICVIE%3D&to=nj2hb&fm=Nan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=jpg&sta_ct=0&fm2=Nanjing02,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=1400effb8b5371872ddb8857ddf67388bf3da504f1a400000000561b&sl=74121294&expires=8h&rt=pr&r=278271724&mlogid=1822320807854483177&vuk=3306957965&vbdid=3637629315&fin=User%201.jpg&fn=User%201.jpg&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=1822320807854483177&dp-callid=0.1.1)
 
-### Manager UML1
-![](http://nj.poms.baidupcs.com/file/94094d576336b5e5dc592bfbe7f8aeac?bkt=p3-140094094d576336b5e5dc592bfbe7f8aeac4b5f416200000007ad42&fid=3641365279-246327-907688412314644&time=1458224673&sign=FDTAXGEROLBH-DCb740ccc5511e5e8fedcff06b081203-fqg6c5uINfisXWvUnhqUVesA1VM%3D&to=nb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=bmp&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=140094094d576336b5e5dc592bfbe7f8aeac4b5f416200000007ad42&sl=76480590&expires=1458311073&rt=sh&r=179563470&mlogid=1784310231307668245&owner=246327&vuk=3641365279&vbdid=2758697113&fin=Manager%20UML1.bmp&fn=Manager%20UML1.bmp&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=1784310231307668245&dp-callid=0.1.1)
 
-### Manager UML2
-![](http://nj.poms.baidupcs.com/file/b00a4a467a7c17d318c441f54ba22dd4?bkt=p3-1400b00a4a467a7c17d318c441f54ba22dd4390f7fa30000000746ee&fid=3641365279-246327-65932330189905&time=1458224744&sign=FDTAXGEROLBH-DCb740ccc5511e5e8fedcff06b081203-0FEdG4fzLXUKREclLrJxfhktExU%3D&to=nb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=bmp&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=1400b00a4a467a7c17d318c441f54ba22dd4390f7fa30000000746ee&sl=76480590&expires=1458311144&rt=sh&r=205918406&mlogid=1784329820210654239&owner=246327&vuk=3641365279&vbdid=2758697113&fin=Manager%20UML2.bmp&fn=Manager%20UML2.bmp&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=1784329820210654239&dp-callid=0.1.1)
 
 
