@@ -40,19 +40,19 @@ Time: 6 Hours
 
 Developer:@zxx,@zcx
 
-Time: 7 Hours 
+Time: 1 Hours 
 
 * #T3
 
 Developer: @zxx,@cym
 
-Time: 7 Hours  
+Time: 6 Hours  
 
 * #T4
 
 Developer: @wjh,@cym
 
-Time: 6 Hours
+Time: 1 Hours
 
 
 
