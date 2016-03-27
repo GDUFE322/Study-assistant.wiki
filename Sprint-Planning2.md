@@ -34,13 +34,13 @@ Sprint 2 backlog
 
 Developer: @wjh,@zcx
 
-Time: 6 Hours
+Time: 9 Hours
 
 * #T2
 
 Developer:@zxx,@zcx
 
-Time: 1 Hours 
+Time: 7 Hours 
 
 * #T3
 
@@ -52,6 +52,6 @@ Time: 6 Hours
 
 Developer: @wjh,@cym
 
-Time: 1 Hours
+Time: 7 Hours
 
 
