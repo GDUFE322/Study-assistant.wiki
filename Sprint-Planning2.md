@@ -2,7 +2,7 @@
 
 List the US you will implement
 
-*  #US1 – 链接数据库
+*  #US1 – 继续连接数据库
 
 *  #US3 – 编写APP主界面，增加实现“发出悬赏”的发帖功能，接受发帖者填写的信息，并且在主界面以"悬赏贴"的形式显示。
 
@@ -16,17 +16,20 @@ Sprint 2 backlog
 
 ### ●Decompose each story into tasks
 
+* US1
+
+  T1 –先完成数据库的链接。
 * US3
 
-  T1 –先完成数据库的链接，制作应用主要界面，添加APP主要功能按钮。
+  T2 –先完成数据库的链接，制作应用主要界面，添加APP主要功能按钮。
 
-  T2 –连接数据库存储资料信息。
+  T3 –连接数据库存储资料信息。
 
 * US4
 
-  T3 – 编写接帖功能。
+  T4 – 编写接帖功能。
 
-  T4 – 完成帖子被接前后的状态转变。
+  T5 – 完成帖子被接前后的状态转变。
 
 ***
 
@@ -56,4 +59,8 @@ Developer: @wjh,@cym
 
 Time: 7 Hours
 
+* #T5
 
+Developer: @wjh,@cym
+
+Time: 7 Hours
