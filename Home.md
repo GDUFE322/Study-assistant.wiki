@@ -7,11 +7,11 @@
 ### Team
 **Team Members**
    
-* SCRUM MASTER：@zcx
+* SCRUM MASTER：@张春秀
 
-* PRODUCT OWNER：@zxx,@wjh
+* PRODUCT OWNER：@钟晓欣,@汪嘉慧
 
-* DEVELOPMERS：@cym,@zxx,@wjh,@zcx
+* DEVELOPMERS：@陈燕敏,@钟晓欣,@汪嘉慧,@张春秀
 
 * E-mail: zcx.pandora@qq.com
 
