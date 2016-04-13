@@ -50,5 +50,10 @@
 
 * [Demo 2](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3-11-16)
 
+* Demo 3
+
+
+***
+
 
 ***
