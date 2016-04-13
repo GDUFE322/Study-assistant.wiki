@@ -40,8 +40,7 @@
 ***
 ### Scrum
 * [Sprint-Planning1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
-* [Scrum-meeting1](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3-11-16)
-* [sprint-meeting2](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting2)
-* [sprint-planning2](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning2)
-
+* [Sprint-meeting1](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3-11-16)
+* [Sprint-planning2](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning2)
+* [Sprint-meeting2](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting2)
 ***
