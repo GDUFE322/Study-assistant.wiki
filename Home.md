@@ -46,9 +46,9 @@
 
 ***
 ### Demo
-* [Sprint-Planning1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
-* [Sprint-meeting1](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3-11-16)
-* [Sprint-planning2](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning2)
-* [Sprint-meeting2](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting2)
+* [Demo 1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
+
+* [Demo 2](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3-11-16)
+
 
 ***
