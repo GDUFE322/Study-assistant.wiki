@@ -2,15 +2,15 @@
 
 1 - What did I accomplished since the last Scrum？
 
-    编写完善上一阶段的sprint planning1；
+    画APP的架构图，完善WIKI其他信息条。
 
 2 - What will I do until the next Scrum?
 
-    Android中APP的客户端和服务端的链接。
+    完成APP的上传分享资源功能。
     
 3 - What obstacles are impeding my progress?
     
-    客户端和服务端之间数据库的链接。
+    APP主页底部导航栏的实现问题。
 
 ***
 
@@ -18,17 +18,15 @@
 
 1 - What did I accomplished since the last Scrum？
 
-    （1）完善product backlog；
-
-    （2）APP的UI设计。
+    编写APP的发出悬赏功能。
 
 2 - What will I do until the next Scrum?
 
-    Android中APP的客户端和服务端的链接。
+    完成APP上传资料功能。
 
 3 - What obstacles are impeding my progress?
 
-    数据库的链接。
+    功能区域的实现。
 ***
 
 
@@ -37,15 +35,15 @@
 
 1 - What did I accomplished since the last Scrum？
 
-    进一步完善细化Product Backlog，绘制管理员用例图和客户用例图。
+    完成了基本界面的跳转。实现sprint planning2中的APP功能。
 
 2 - What will I do until the next Scrum?
 
-    Android中APP的客户端和服务端的链接。 
+    完成。 
 
 3 - What obstacles are impeding my progress?
 
-    数据库的链接。
+    底部导航栏的布局实现
 
 ***
 
@@ -54,11 +52,11 @@
 
 1 - What did I accomplished since the last Scrum？
 
-    APP主界面的设计。
+    完善WIKI其他信息条.
 
 2 - What will I do until the next Scrum?
 
-    Android中APP的客户端和服务端的链接。 
+    画出燃尽图，实现APP查询资料的功能。 
 
 3 - What obstacles are impeding my progress?
 
