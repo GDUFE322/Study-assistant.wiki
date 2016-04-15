@@ -40,8 +40,6 @@
 * [Architecture](https://github.com/GDUFE322/Study-assistant/wiki/Architecture-&-Design)
 
 ***
-
-***
 ### Scrum
 * [Sprint-Planning1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
 * [Sprint-meeting1](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3-11-16)
