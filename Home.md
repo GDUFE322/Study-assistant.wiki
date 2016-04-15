@@ -32,10 +32,14 @@
 
 ***
 ### Product Backlog
-* [Usecase](https://github.com/GDUFE322/Study-assistant/wiki/Usecase)
 * [Product-Backlog](https://github.com/GDUFE322/Study-assistant/wiki/Product-Backlog)
+* [Usecase](https://github.com/GDUFE322/Study-assistant/wiki/Usecase)
 * [Requirements-validation](https://github.com/GDUFE322/Study-assistant/wiki/Requirements-validation)
 
+### Architecture & Design
+* [Architecture](https://github.com/GDUFE322/Study-assistant/wiki/Architecture-&-Design)
+
+***
 
 ***
 ### Scrum
@@ -58,7 +62,3 @@
 
 ***
 
-### Architecture & Design
-* [Architecture](https://github.com/GDUFE322/Study-assistant/wiki/Architecture-&-Design)
-
-***
