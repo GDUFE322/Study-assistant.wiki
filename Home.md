@@ -49,7 +49,7 @@
 ***
 
 ### Demo & Retrospectives
-https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
+* [Demo1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
 
 * Demo 2
 
@@ -60,4 +60,5 @@ https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
 
 ### Architecture & Design
 * [Architecture](https://github.com/GDUFE322/Study-assistant/wiki/Architecture-&-Design)
+
 ***
