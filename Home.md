@@ -41,16 +41,17 @@
 
 ***
 ### Scrum
+第一阶段：
 * [Sprint-Planning 1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
 * [Sprint-meeting 1](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3-11-16)
 * [燃尽图 1](http://yun.baidu.com/share/link?shareid=1257499927&uk=3641365279)
 
-
+第二阶段：
 * [Sprint-planning 2](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning2)
 * [Sprint-meeting 2](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting2)
 * [燃尽图 2](http://yun.baidu.com/share/link?shareid=1263718547&uk=3641365279)
 
-
+第三阶段：
 * [Sprint-planning3](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning3)
 * [Sprint-meeting3](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3)
 * [燃尽图 3](http://yun.baidu.com/share/link?shareid=1269424023&uk=3641365279)
