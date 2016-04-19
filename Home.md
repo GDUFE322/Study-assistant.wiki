@@ -52,8 +52,8 @@
 * [燃尽图 2](http://yun.baidu.com/share/link?shareid=1263718547&uk=3641365279)
 
 第三阶段：
-* [Sprint-planning3](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning3)
-* [Sprint-meeting3](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3)
+* [Sprint-planning 3](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning3)
+* [Sprint-meeting 3](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3)
 * [燃尽图 3](http://yun.baidu.com/share/link?shareid=1269424023&uk=3641365279)
 
 ***
