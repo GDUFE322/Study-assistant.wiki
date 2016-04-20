@@ -33,7 +33,7 @@
 ***
 ### Product Backlog
 * [Product-Backlog](https://github.com/GDUFE322/Study-assistant/wiki/Product-Backlog)
-* [Usecase](https://github.com/GDUFE322/Study-assistant/wiki/Usecase)
+* [Usecase](https://github.com/GDUFE322/Study-assistant/wiki/Usecase%EF%BC%88%E7%94%A8%E4%BE%8B%E5%9B%BE%EF%BC%89)
 * [Requirements-validation](https://github.com/GDUFE322/Study-assistant/wiki/Requirements-validation)
 
 ### Architecture & Design
