@@ -63,11 +63,11 @@
 ***
 
 ### Demo & Retrospectives
-* [Demo1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
+* [Demo1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)& Retrospectives
 
-* [Demo2](http://pan.baidu.com/s/1mhSM8rQ)
+* [Demo2](http://pan.baidu.com/s/1mhSM8rQ)& Retrospectives
 
-* [Demo3](http://pan.baidu.com/s/1mhSM8rQ)
+* [Demo3](http://pan.baidu.com/s/1mhSM8rQ)& Retrospectives
 
 
 ***
