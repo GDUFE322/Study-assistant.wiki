@@ -65,7 +65,7 @@
 ### Demo & Retrospectives
 * [Demo1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)& Retrospectives
 
-* [Demo2](http://pan.baidu.com/s/1mhSM8rQ)& Retrospectives
+* [Demo2](http://yun.baidu.com/share/link?shareid=1229231679&uk=393571153)& Retrospectives
 
 * [Demo3](http://pan.baidu.com/s/1mhSM8rQ)& Retrospectives
 
