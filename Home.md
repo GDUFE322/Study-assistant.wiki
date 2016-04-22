@@ -61,9 +61,9 @@
 ### Demo & Retrospectives
 * [Demo1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)
 
-* Demo 2
+* [Demo2](http://pan.baidu.com/s/1mhSM8rQ)
 
-* Demo 3
+* [Demo3](http://pan.baidu.com/s/1mhSM8rQ)
 
 
 ***
