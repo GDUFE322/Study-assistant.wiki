@@ -71,6 +71,7 @@
 2 - What will I do until the next Scrum?
 
     （1）设计APP注册界面。
+    （2）完成阶段1的燃尽图。
 
 3 - What obstacles are impeding my progress?
 
