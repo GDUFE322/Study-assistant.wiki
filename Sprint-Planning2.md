@@ -18,13 +18,17 @@ Sprint 2 backlog
 
   T1 –制作应用主要界面，添加APP主要功能按钮。
 
-  T2 –连接数据库存储资料信息。
+  T2 –编写发出悬赏功能。
+
+  T3 –建立数据库悬赏接收表和发出表。
+
+  T4 –搭建WEB服务器。
 
 * US4
 
-  T3 – 编写接帖功能。
+  T5 – 编写接帖功能。
 
-  T4 – 完成帖子被接前后的状态转变。
+  T6 – 完成帖子被接前后的状态转变。
 
 ***
 
@@ -32,26 +36,37 @@ Sprint 2 backlog
 
 * #T1
 
-Developer: @wjh,@zcx
+Developer: @cym
 
 Time: 9 Hours
 
 * #T2
 
-Developer:@zxx,@zcx
+Developer:@zcx
 
-Time: 7 Hours 
+Time: 1 Day
 
 * #T3
 
-Developer: @zxx,@cym
+Developer: @zxx
 
-Time: 6 Hours  
+Time: 1 Hour  
 
 * #T4
 
-Developer: @wjh,@cym
+Developer: @zxx
 
-Time: 7 Hours
+Time: 5 Days
 
+* #T5
+
+Developer: @wjh
+
+Time: 2 Days
+
+* #T6
+
+Developer: @wjh
+
+Time: 2 Days
 
