@@ -65,7 +65,7 @@
 
     （1）完善APP各部分功能设计；
 
-    （2）解决组员间的问题。
+    （2）完成阶段2的燃尽图。
 
 2 - What will I do until the next Scrum?
 
