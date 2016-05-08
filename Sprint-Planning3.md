@@ -29,6 +29,7 @@ Sprint 3 backlog
 
 * US7
 
+* T5 –完成APP的下载学习资源功能。
 * T6 –Android客户端与服务器端连接。
 
 ***
