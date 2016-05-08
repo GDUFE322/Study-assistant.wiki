@@ -32,25 +32,25 @@ Sprint 1 backlog
 
 * #T1
 
-Developer: @wjh,@zcx
+Developer: @wjh,@cym
 
 Time: 6 Hours
 
 * #T2
 
-Developer:@zxx,@zcx
+Developer:@zxx
 
 Time: 1 Hours 
 
 * #T3
 
-Developer: @zxx,@cym
+Developer: @zcx,@wjh
 
 Time: 6 Hours  
 
 * #T4
 
-Developer: @wjh,@cym
+Developer: @zxx
 
 Time: 1 Hours
 
