@@ -36,12 +36,15 @@
 * [Usecase](https://github.com/GDUFE322/Study-assistant/wiki/Usecase%EF%BC%88%E7%94%A8%E4%BE%8B%E5%9B%BE%EF%BC%89)
 
 
+****
 ### Requirements-validation
 * [Requirements-validation](https://github.com/GDUFE322/Study-assistant/wiki/Requirements-validation)
 
 
+****
 ### Architecture & Design
 * [Architecture](https://github.com/GDUFE322/Study-assistant/wiki/Architecture-&-Design)
+
 
 ***
 ### Scrum
@@ -60,8 +63,15 @@
 * [Sprint-meeting 3](https://github.com/GDUFE322/Study-assistant/wiki/Scrum-meeting3)
 * [燃尽图 3](http://yun.baidu.com/share/link?shareid=1269424023&uk=3641365279)
 
-***
 
+***
+### Testing
+* [tasting1](https://github.com/GDUFE322/Study-assistant/wiki/testing1)
+* [tasting2](https://github.com/GDUFE322/Study-assistant/wiki/testing2)
+* [tasting3](https://github.com/GDUFE322/Study-assistant/wiki/testing3)
+
+
+****
 ### Demo & Retrospectives
 * [Demo1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)& Retrospectives
 
@@ -71,4 +81,3 @@
 
 
 ***
-
