@@ -79,7 +79,7 @@
 
 ****
 ### Demo & Retrospectives
-* [Demo1](https://github.com/GDUFE322/Study-assistant/wiki/Sprint-Planning1)& Retrospectives
+* [Demo1](http://pan.baidu.com/play/video#video/path=%2F20160326_223733.mp4&t=-1)& Retrospectives
 
 * [Demo2](http://yun.baidu.com/share/link?shareid=1229231679&uk=393571153)& Retrospectives
 
