@@ -60,7 +60,7 @@
 1 - What did I accomplished since the last Scrum？
 
     （1）编写设计APP下载代码；
-    （2）修改数据库表。
+    （2）完成阶段3的燃尽图。
 
 2 - What will I do until the next Scrum?
 
