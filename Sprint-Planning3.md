@@ -10,7 +10,7 @@ List the US you will implement
 
 ### ●Label
 
-Sprint 2 backlog
+Sprint 3 backlog
 ***
 
 ### ●Decompose each story into tasks
