@@ -70,7 +70,7 @@
 
 2 - What will I do until the next Scrum?
 
-     设计APP注册界面。
+    （1）设计APP注册界面。
 
 3 - What obstacles are impeding my progress?
 
