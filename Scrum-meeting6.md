@@ -68,7 +68,7 @@
 2 - What will I do until the next Scrum?
 
      （1）编写设计APP下载代码，
-     （2）修改数据库表。
+     （2）完成阶段3的燃尽图。
 
 3 - What obstacles are impeding my progress?
 
