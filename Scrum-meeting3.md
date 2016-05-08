@@ -67,11 +67,11 @@
 
     （1）设计APP注册界面；
 
-    （2）学习使用Github。
+    （2）完成阶段1的燃尽图。
 
 2 - What will I do until the next Scrum?
 
-     设计APP个人中心界面。
+     （1）设计APP个人中心界面。
 
 3 - What obstacles are impeding my progress?
 
