@@ -89,3 +89,7 @@
 ***
 ### Software Development Reflection
 * [Software Development Reflection](http://yun.baidu.com/share/link?shareid=1784222327&uk=3766451226)
+
+***
+### 用户使用手册
+* [用户使用手册](http://yun.baidu.com/share/link?shareid=2219422999&uk=3641365279)
